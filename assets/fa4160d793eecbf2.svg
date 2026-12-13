@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="400" height="16" viewBox="0 0 400 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ornament-divider">
+<line id="Line" y1="7.5" x2="160.444" y2="7.5" stroke="#E5DEC9"/>
+<g id="ornament-center">
+<rect id="Rectangle" x="180.686" y="3.75735" width="6.00001" height="6.00001" transform="rotate(45 180.686 3.75735)" fill="#7A2020"/>
+<line id="Line_2" x1="189.429" y1="2" x2="189.429" y2="14" stroke="#7A2020"/>
+<path id="Rectangle_2" d="M200 1.63603L206.364 8L200 14.364L193.636 8L200 1.63603Z" stroke="#7A2020"/>
+<line id="Line_3" x1="211.571" y1="2" x2="211.571" y2="14" stroke="#7A2020"/>
+<rect id="Rectangle_3" x="219.314" y="3.75735" width="6.00001" height="6.00001" transform="rotate(45 219.314 3.75735)" fill="#7A2020"/>
+</g>
+<line id="Line_4" x1="239.556" y1="7.5" x2="400" y2="7.5" stroke="#E5DEC9"/>
+</g>
+</svg>
